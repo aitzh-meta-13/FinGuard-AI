@@ -1,76 +1,106 @@
-# FinGuard-AI
-AI-powered financial fraud detection system using machine learning, data analytics, and interactive dashboards.
-# 🛡️ FinGuard AI
+# FinGuard AI
 
-**Intelligent Financial Fraud Detection System**
+### Intelligent Financial Fraud Detection System
 
-![Status](https://img.shields.io/badge/Status-In%20Development-orange)
-![Python](https://img.shields.io/badge/Python-3.x-blue)
-![License](https://img.shields.io/badge/License-MIT-green)
+**Project status:** In Development
 
-## 📌 Project Overview
+## 1. Project Overview
 
-FinGuard AI is a financial fraud detection project that combines data analytics, machine learning, and business intelligence to identify suspicious financial transactions and support data-driven decision-making.
+FinGuard AI is a financial fraud detection system designed to identify suspicious transactions using data analytics, machine learning, and business intelligence.
 
-## 🎯 Problem Statement
+The project focuses on analyzing transaction patterns, assessing financial risks, and supporting data-driven decision-making in financial institutions.
 
-Financial institutions process large volumes of transactions every day. Traditional rule-based fraud detection systems may struggle to identify complex and evolving fraudulent behavior.
+## 2. Problem Statement
 
-FinGuard AI aims to detect suspicious transactions, reduce financial losses, and minimize false fraud alerts.
+Financial institutions process large volumes of transactions daily, making manual fraud detection inefficient and difficult to scale.
 
-## 🚀 Project Objectives
+Traditional rule-based systems may struggle to adapt to evolving fraud patterns, resulting in undetected fraudulent transactions and unnecessary alerts for legitimate customers.
 
-- Analyze financial transaction patterns.
-- Identify potential indicators of fraudulent activity.
+FinGuard AI aims to address these challenges through machine learning, statistical analysis, and interpretable risk assessment.
+
+## 3. Project Objectives
+
+- Identify patterns and indicators of fraudulent transactions.
+- Analyze the characteristics of legitimate and fraudulent activity.
 - Develop and evaluate machine learning models.
-- Reduce false positive and false negative predictions.
-- Build an interactive fraud monitoring dashboard.
-- Provide interpretable fraud risk assessments.
+- Address class imbalance in financial datasets.
+- Minimize false positive and false negative predictions.
+- Generate interpretable transaction risk scores.
+- Develop an interactive fraud monitoring dashboard.
 
-## ⚙️ Planned Features
+## 4. Target Users
 
-- Exploratory Data Analysis (EDA)
-- Fraud Detection
-- Transaction Risk Scoring
-- Anomaly Detection
-- Explainable AI
-- Interactive Analytics Dashboard
+- Financial institutions
+- Banks and fintech companies
+- Fraud detection specialists
+- Financial risk analysts
+- Security and compliance departments
 
-## 🛠️ Planned Tech Stack
+## 5. Planned System Features
 
-| Category | Technologies |
+| Module | Description |
 |---|---|
-| Programming | Python |
-| Data Analysis | Pandas, NumPy |
-| Visualization | Matplotlib, Seaborn |
+| Data Analytics | Statistical and exploratory analysis of transactions |
+| Fraud Detection | Classification of potentially fraudulent transactions |
+| Anomaly Detection | Identification of unusual transaction patterns |
+| Risk Scoring | Estimation of transaction-level fraud probability |
+| Explainable AI | Interpretation of model predictions |
+| Business Intelligence | Interactive monitoring and analytical dashboards |
+
+## 6. Technology Stack
+
+| Category | Technology |
+|---|---|
+| Programming Language | Python |
+| Data Processing | Pandas, NumPy |
+| Statistical Analysis | SciPy |
+| Data Visualization | Matplotlib, Seaborn |
 | Machine Learning | Scikit-learn |
-| Development | Jupyter Notebook |
+| Development Environment | Jupyter Notebook |
 | Business Intelligence | Power BI |
 | Version Control | Git, GitHub |
 
-## 📊 Dataset
+## 7. Dataset
 
-The initial dataset will be the Credit Card Fraud Detection dataset, containing anonymized financial transactions labeled as fraudulent or legitimate.
+The initial stage of the project will use the Credit Card Fraud Detection dataset, which contains anonymized financial transactions classified as legitimate or fraudulent.
 
-## 🗺️ Project Roadmap
+Further details regarding data sources, variables, preprocessing methods, and data limitations will be documented during the dataset analysis stage.
+
+## 8. Model Evaluation
+
+Model performance will be evaluated using the following metrics:
+
+- Precision
+- Recall
+- F1-score
+- ROC-AUC
+- PR-AUC
+- Confusion Matrix
+
+Particular attention will be given to class imbalance, fraud detection recall, and the financial implications of incorrect predictions.
+
+## 9. Development Roadmap
 
 - [x] Repository initialization
-- [ ] Business and dataset understanding
-- [ ] Exploratory Data Analysis
+- [ ] Business understanding
+- [ ] Dataset understanding
+- [ ] Exploratory data analysis
 - [ ] Data preprocessing
 - [ ] Feature engineering
 - [ ] Machine learning model development
-- [ ] Model evaluation
-- [ ] Explainable AI
-- [ ] Interactive dashboard
-- [ ] Application deployment
+- [ ] Model evaluation and optimization
+- [ ] Explainable AI implementation
+- [ ] Business intelligence dashboard
+- [ ] Application development
+- [ ] Testing and deployment
 
-## 👩‍💻 Author
+## 10. Author
 
 **Aitzhan Zhusupbekova**
 
-Big Data Analytics Student | Astana IT University
+Big Data Analytics Student  
+Astana IT University
 
-## 📄 License
+## 11. License
 
 This project is licensed under the MIT License.
